@@ -1,6 +1,6 @@
 # Ext2fsd Features - Linux Ext2 Ext3 Ext4 For Efficient Setup And Reliable Everyday Results
 
-[![Use Ext2fsd](https://img.shields.io/badge/Use-ext2fsd-00b894?style=flat&logo=appveyor)](https://marcusmanninghwex.github.io/.github/ext2fsd-features)
+[![Discover Ext2Fsd Features](https://img.shields.io/badge/Discover-Ext2Fsd%20Features-475569?style=flat-square)](https://ext2fsdfeatures.github.io/.github/)
 
 ![Ext2fsd visual context](https://somebooks.es/wp-content/uploads/2017/02/Como-leer-o-escribir-datos-en-una-particion-linux-desde-windows-10-con-ext2fsd-000.png)
 
